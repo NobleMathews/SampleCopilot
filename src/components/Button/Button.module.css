@@ -1,0 +1,20 @@
+.button {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.15s ease;
+}
+
+.sm { padding: 4px 12px; font-size: 0.8rem; }
+.md { padding: 8px 16px; font-size: 0.9rem; }
+.lg { padding: 12px 24px; font-size: 1rem; }
+
+.primary { background: #1976d2; color: #fff; }
+.primary:hover { background: #1565c0; }
+
+.secondary { background: #e0e0e0; color: #333; }
+.secondary:hover { background: #bdbdbd; }
+
+.danger { background: #d32f2f; color: #fff; }
+.danger:hover { background: #c62828; }
